@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+     <style>
+
+ body {
+            background: radial-gradient(circle at center, #0a1a3c 20%, #1a237e 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            padding: 0;
+
+        }
+
+        .container{
+            background: #ffd700;
+            border: 3px solid  rgba(253, 85, 7, 0.85);
+            border-radius: 20px;
+            box-shadow: 0 0 30px #ffd70088;
+            padding: 150px 50px;
+            min-width: 250px;
+            max-width: 50vw;
+            text-align: center;
+        }
+
+        #myButton{
+            border: none;
+            border-radius: 10px;
+            padding: 10px;
+            background-color: rgba(253, 85, 7, 0.85);
+            color: white;
+            cursor: pointer;
+            font-size: 20px;
+
+        }
+
+        #myReplay{
+            border: none;
+            border-radius: 10px;
+            padding: 10px;
+            background-color: red;
+            color: white;
+            cursor: pointer;
+            font-size: 20px;
+
+        }
+
+
+        #myInput{
+             border: none;
+            border-radius: 10px;
+            padding: 10px 20px;
+            background-color: rgba(253, 85, 7, 0.85);
+            color: white;
+            font-size: 20px;
+            outline: none;
+        }
+
+        h1{
+            color:  white;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        #show{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 1.5em;
+            color: red;
+        }
+</style>
+</head>
+<body>
+    
+    <h1>Guess a number between 1 and 70</h1>
+   <div class="container">
+    <div id="show"></div>
+    <input type="text" id="myInput">
+    <button id="myButton">Click ok</button>
+    <button id="myReplay" style="display: none;">Play Again</button>
+</div> 
+
+
+</body>
+<script src="guess.js"></script>
+</html>
